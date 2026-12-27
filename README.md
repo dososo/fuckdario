@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="public/art/logo.webp" width="184" alt="嘴硬街机厅">
+<img src="public/art/logo.webp" width="184" alt="嘴硬街机厅 · Fuck Dario">
 
-# 嘴硬街机厅 · Fuck Dario
+# 嘴硬街机厅
 
 **他坚持自己没破防。左边的镜片有不同意见。**
 
 [![在线试玩](https://img.shields.io/badge/PLAY-fuckdario.org-92256B?style=flat-square)](https://fuckdario.org/)
 [![开源版本](https://img.shields.io/badge/Release-v2.6.2-552485?style=flat-square)](https://github.com/dososo/fuckdario/releases/tag/v2.6.2)
-[![语言](https://img.shields.io/badge/语言-14-AD5800?style=flat-square)](docs/play.md)
 [![MIT](https://img.shields.io/badge/License-MIT-176656?style=flat-square)](LICENSE)
 
-**[🎮 直接开玩](https://fuckdario.org/)　·　[🎬 看 20 秒有声实录](https://github.com/dososo/fuckdario/releases/download/v2.6.2/gameplay.mp4)　·　[🏆 看全球榜玩法](docs/world.md)**
+**[🎮 开玩](https://fuckdario.org/)　·　[🎬 20 秒实录](https://github.com/dososo/fuckdario/releases/download/v2.6.2/gameplay.mp4)　·　[🏆 全球榜](docs/world.md)**
 
 <a href="https://fuckdario.org/"><img src="docs/media/play/preview.webp" width="100%" alt="游戏实录节选，点亮双耳、触发金币雨和喷嚏。点击进入游戏"></a>
 
-[形态与彩蛋](docs/play.md)　·　[排行与弹幕](docs/world.md)　·　[六支视频](docs/videos.md)　·　[运行与部署](docs/develop.md)　·　[版本变化](CHANGELOG.md)
+[形态与彩蛋](docs/play.md)　·　[排行与弹幕](docs/world.md)　·　[六支视频](docs/videos.md)<br>
+[运行与部署](docs/develop.md)　·　[版本变化](CHANGELOG.md)
 
 </div>
 
@@ -53,32 +53,25 @@
 
 ## 全球榜上，第二名可以坐两个人
 
-<table>
-<tr>
-<td width="53%" valign="top"><img src="docs/media/world/desktop-table.jpg" width="100%" alt="全球连击榜，两位玩家同为 268 连击，并列第二"></td>
-<td width="47%" valign="top">
+挑战看本局积分。全球榜比的是加入后经服务器确认的最高连击。**两个人都打出 268 连击，并列第二，下一位就是第四。**
 
-**看分数，还是比手速？**
+<div align="center">
+<img src="docs/media/world/desktop-table.jpg" width="470" alt="全球连击榜，两位玩家同为 268 连击，并列第二">
+</div>
 
-挑战看本局积分。全球榜比的是加入后经服务器确认的最高连击。
+1. **先看榜**　点金色奖杯或连击数字，查看全球前 50。
+2. **再参赛**　点「加入全球榜」后开始记录成绩。个人名次和最高连击单独列在顶部。
+3. **随时撤榜**　可以改昵称、隐藏地区，或选择「退出并删除」撤下纪录。
 
-1. 点金色奖杯或连击数字，先看全球前 50。
-2. 点「加入全球榜」，再开始冲纪录。
-3. 顶部看自己排第几。并列第二，下一位就是第四。
+### 观众席也有事干
 
-**观众席也有事干**
+<img src="docs/media/world/desktop-stream.jpg" width="390" alt="弹幕独立播放区和加一按钮">
 
-<img src="docs/media/world/desktop-stream.jpg" width="100%" alt="弹幕独立播放区和加一按钮">
-
-可以改昵称、隐藏地区、搜索历史。退出并删除会撤下自己的纪录。
-
-</td>
-</tr>
-</table>
+遇到好笑的吐槽，点一下「+1」。想找刚才飘过去的那句？打开历史，按关键词或地区筛选。
 
 榜单和弹幕截图来自隔离演示，昵称、地区、成绩及发言均为示例。[看参赛、查榜、退出和弹幕操作 →](docs/world.md)
 
-## 电脑和手机都能玩
+## 电脑和手机都能玩，支持 14 种语言
 
 <table>
 <tr>
