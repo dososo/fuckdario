@@ -1,3 +1,5 @@
+**中文** · [English](play.en.md)
+
 # 玩法图鉴
 
 [回到首页](../README.md)　/　[去玩一局](https://fuckdario.org/)　/　[全球榜和弹幕](world.md)　/　[看实录](videos.md)

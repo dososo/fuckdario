@@ -1,3 +1,5 @@
+**中文** · [English](videos.en.md)
+
 # 放映厅 · 六支有声视频
 
 [回到首页](../README.md)　/　[在线试玩](https://fuckdario.org/)　/　[全部视频与校验文件](https://github.com/dososo/fuckdario/releases/tag/v2.6.2)

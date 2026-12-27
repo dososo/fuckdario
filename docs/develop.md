@@ -1,3 +1,5 @@
+**中文** · [English](develop.en.md)
+
 # 运行与开发
 
 [项目首页](../README.md)　/　[玩法](play.md)　/　[排行与弹幕](world.md)　/　[素材说明](../THIRD_PARTY_NOTICES.md)

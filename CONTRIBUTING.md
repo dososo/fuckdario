@@ -1,3 +1,5 @@
+**中文** · [English](CONTRIBUTING.en.md)
+
 # 一起来改这台街机
 
 [反馈问题或提新玩法](https://github.com/dososo/fuckdario/issues) · [启动与测试](docs/develop.md)

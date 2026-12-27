@@ -1,3 +1,5 @@
+**中文** · [English](CHANGELOG.en.md)
+
 # 从一记巴掌到全球连击榜
 
 [在线体验](https://fuckdario.org/) · [首个开源发行版](https://github.com/dososo/fuckdario/releases/tag/v2.6.2)

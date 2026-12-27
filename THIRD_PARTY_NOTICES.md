@@ -1,3 +1,5 @@
+**中文** · [English](THIRD_PARTY_NOTICES.en.md)
+
 # 素材、许可和署名
 
 [项目许可](LICENSE) · [运行时署名原文](public/credits.txt) · [旗帜许可](public/flags/LICENSE.txt)

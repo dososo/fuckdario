@@ -1,3 +1,5 @@
+**中文** · [English](world.en.md)
+
 # 全球连击榜与弹幕
 
 [回到首页](../README.md)　/　[现在开玩](https://fuckdario.org/)　/　[玩法图鉴](play.md)　/　[实机录像](videos.md)
