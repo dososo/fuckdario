@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1536" width="1024" height="1536">
+<title>小杠头 · 木偶陪练</title>
+<defs>
+ <linearGradient id="gold" x2="0.2" y2="1"><stop stop-color="#ffefa0"/><stop offset=".44" stop-color="#ffb92d"/><stop offset=".65" stop-color="#e97a0c"/><stop offset="1" stop-color="#f9be3a"/></linearGradient>
+ <linearGradient id="bronze" x2=".3" y2="1"><stop stop-color="#bc7d42"/><stop offset="1" stop-color="#7b381e"/></linearGradient>
+ <radialGradient id="face" cx=".43" cy=".36" r=".66"><stop stop-color="#ffe4b4"/><stop offset=".63" stop-color="#ffbc83"/><stop offset=".92" stop-color="#d87551"/><stop offset="1" stop-color="#b44338"/></radialGradient>
+ <radialGradient id="nose" cx=".4" cy=".2" r=".85"><stop stop-color="#ffc895"/><stop offset=".65" stop-color="#fb8052"/><stop offset="1" stop-color="#b03637"/></radialGradient>
+ <radialGradient id="jade" cx=".38" cy=".2" r=".86"><stop stop-color="#20ab76"/><stop offset=".47" stop-color="#096353"/><stop offset="1" stop-color="#062636"/></radialGradient>
+ <linearGradient id="stone" x2=".85" y2=".25"><stop stop-color="#412446"/><stop offset=".5" stop-color="#a46591"/><stop offset=".82" stop-color="#754175"/><stop offset="1" stop-color="#301e40"/></linearGradient>
+ <linearGradient id="cap" x2=".8" y2=".6"><stop stop-color="#25735c"/><stop offset=".5" stop-color="#12413d"/><stop offset="1" stop-color="#051f28"/></linearGradient>
+ <radialGradient id="ruby" cx=".32" cy=".24" r=".7"><stop stop-color="#e04d25"/><stop offset="1" stop-color="#801d1a"/></radialGradient>
+ <g id="knee">
+  <path d="M341 938Q327 964 317 1035L281 1095L298 1141L278 1156Q284 1175 490 1171L509 935Z" fill="url(#jade)"/>
+  <path d="M324 1038Q376 933 459 981Q496 1001 501 1098Q501 1177 412 1170Q321 1165 324 1038Z" fill="url(#jade)"/>
+  <path d="M335 1054Q377 967 446 992M352 1080C382 1080 389 1046 421 1068C459 1093 477 1061 436 1058C427 1029 396 1030 390 1053Q358 1047 352 1080Z" fill="none" stroke="#edac3b" stroke-width="9"/>
+  <path d="M357 1134Q407 1165 470 1121" fill="none" stroke="#0a2b34" stroke-width="13"/>
+ </g>
+ <g id="ear">
+  <path fill="url(#face)" d="M314 478C256 422 236 480 263 545Q275 600 315 608Z"/>
+  <path d="M268 503Q281 471 297 524Q274 528 291 561" stroke="#a64c37" fill="none" stroke-width="11"/>
+ </g>
+ <g id="cheek">
+  <ellipse cx="389" cy="650" rx="43" ry="21" transform="rotate(12 389 650)" fill="#ef654b" stroke="none" opacity=".68"/>
+  <path d="M370 654L378 640M389 656L398 641M408 661L415 648" stroke-width="5" stroke="#a43c35"/>
+ </g>
+ <g id="eye">
+  <path d="M360 546Q407 516 471 556Q465 583 418 582Q375 582 360 546Z" fill="#fff3dc" stroke-width="8"/>
+  <path d="M427 540Q408 565 433 574Q459 579 459 551Z" stroke-width="4" fill="#2b1720"/>
+  <circle cx="448" cy="552" r="6" fill="white" stroke="none"/>
+ </g>
+ <g id="rivet">
+  <circle cx="0" cy="0" r="15" stroke-width="5" fill="url(#gold)"/>
+  <path d="M-6 7L6 -7" stroke-width="4" stroke="#6e341f"/>
+ </g>
+ <g id="sleeve">
+  <path d="M343 645Q175 743 339 935L417 795Z" fill="url(#jade)"/>
+  <path d="M286 741Q255 801 318 878M287 707Q315 719 317 758M327 803L300 823L328 845L352 821Z" fill="none" stroke="url(#gold)" stroke-width="11"/>
+ </g>
+ <g id="hinge">
+  <circle cx="364" cy="698" r="18" fill="url(#bronze)" stroke-width="6"/>
+  <path d="M355 698H373" stroke="#521f24" stroke-width="6"/>
+ </g>
+</defs>
+<g stroke="#1d1220" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+ <!-- 带铆钉的底座 -->
+ <path d="M186 1178L813 1173L816 1259C812 1324 205 1325 186 1261Z" fill="url(#stone)"/>
+ <path d="M210 1198L217 1261L265 1278M732 1280L775 1266L782 1199" fill="none" stroke="#c18db6" stroke-width="7"/>
+ <ellipse cx="500" cy="1174" rx="311" ry="43" fill="#edacd1"/>
+ <path d="M343 1195L679 1195L716 1243L679 1291H343L307 1244Z" fill="url(#gold)"/>
+ <path d="M352 1208H668L699 1243L668 1278H352L324 1244Z" fill="none" stroke="#813516" stroke-width="5"/>
+ <use xlink:href="#rivet" x="361" y="1243"/><use xlink:href="#rivet" x="660" y="1243"/>
+ <!-- 铭牌「小杠头」，不依赖系统字体 -->
+ <path fill="none" stroke-width="9" d="M438 1218V1266L427 1262M418 1235L409 1254M455 1235L466 1253M478 1234H502M490 1218V1267M490 1236L477 1256M490 1236L500 1247M508 1224H536M522 1225V1261M504 1262H541M565 1220L574 1227M558 1235L568 1241M552 1248H607M589 1218Q592 1255 558 1267M587 1254L605 1267"/>
+ <!-- 布袍、膝、腰带 -->
+ <use xlink:href="#knee"/><use xlink:href="#knee" transform="translate(1010) scale(-1 1)"/>
+ <use xlink:href="#sleeve"/><use xlink:href="#sleeve" transform="translate(1014) scale(-1 1)"/>
+ <path d="M306 697Q511 624 707 704L667 936Q485 977 343 934Z" fill="url(#jade)"/>
+ <path d="M355 747L522 906L668 739" fill="none" stroke="#f5c06c" stroke-width="20"/>
+ <path d="M370 942L664 762" fill="none" stroke="#22121e" stroke-width="37"/>
+ <path d="M370 942L664 762" fill="none" stroke="url(#gold)" stroke-width="20"/>
+ <path d="M343 895Q501 933 667 895L665 956Q507 990 344 954Z" fill="url(#ruby)"/>
+ <path d="M347 911Q507 945 663 911M347 940Q507 972 663 940" fill="none" stroke="#fba733" stroke-width="6"/>
+ <rect x="453" y="902" width="107" height="73" rx="19" fill="url(#gold)" stroke-width="9"/>
+ <path d="M507 914L541 938L507 962L472 939Z" fill="url(#jade)" stroke-width="6"/>
+ <circle cx="503" cy="932" r="6" fill="#8cf0ac" stroke="none"/>
+ <!-- 帽冠与两鬓 -->
+ <path d="M272 513Q194 362 272 233C327 113 731 118 770 283Q813 369 750 530Z" fill="#3c2022"/>
+ <use xlink:href="#ear"/><use xlink:href="#ear" transform="translate(1025) scale(-1 1)"/>
+ <path d="M301 500C251 307 361 184 499 185Q786 190 726 532C737 724 615 817 509 816Q334 805 303 594Z" fill="url(#face)"/>
+ <path d="M334 440Q411 367 505 402Q590 427 677 381M390 376Q421 357 490 370M405 730Q507 763 622 729" fill="none" stroke-width="6" stroke="#ad5740" opacity=".24"/>
+ <path d="M312 322Q304 427 291 476L320 525L333 441L378 351Q400 399 453 395Q436 359 452 335Q519 393 574 369Q545 350 543 323L670 332Q662 387 692 435L709 507L746 435L733 289Z" fill="#4a2620"/>
+ <path d="M387 322Q393 364 419 369M458 322Q486 353 524 355" stroke="#935134" stroke-width="10" fill="none"/>
+ <circle cx="505" cy="113" r="47" fill="url(#ruby)"/>
+ <path d="M487 94Q493 86 510 86" fill="none" stroke="#cc8b45" stroke-width="9"/>
+ <path d="M238 322Q276 151 478 144Q702 112 778 319Q472 262 238 322Z" fill="url(#cap)"/>
+ <path d="M334 279Q353 194 441 165M682 267Q666 194 577 161" fill="none" stroke="#267962"/>
+ <path d="M246 302Q498 200 774 289L774 367Q536 285 246 381Z" fill="url(#cap)"/>
+ <path d="M259 310Q490 218 761 298M259 361Q507 277 760 349" fill="none" stroke="url(#bronze)" stroke-width="11"/>
+ <circle cx="505" cy="283" r="64" fill="url(#bronze)"/>
+ <circle cx="505" cy="283" r="45" stroke="#713423" stroke-width="6" fill="url(#gold)"/>
+ <path d="M483 273H528M485 294H525" stroke="#762622" stroke-width="11"/>
+ <!-- 木偶脸 -->
+ <path d="M338 478Q379 418 452 479L478 514Q396 470 338 478ZM557 506L593 471Q639 426 691 454Q636 453 557 506Z" fill="#402121" stroke-width="9"/>
+ <use xlink:href="#eye"/><use xlink:href="#eye" transform="translate(1031 -8) scale(-1 1)"/>
+ <use xlink:href="#cheek"/><use xlink:href="#cheek" transform="translate(1034) scale(-1 1)"/>
+ <use xlink:href="#hinge"/><use xlink:href="#hinge" transform="translate(1033) scale(-1 1)"/>
+ <path d="M469 635Q472 610 512 604Q562 604 569 646L559 669Q505 697 464 661Z" fill="url(#nose)" stroke="#7e3022" stroke-width="7"/>
+ <ellipse cx="507" cy="626" rx="17" ry="8" fill="#ffe1aa" stroke="none"/>
+ <path d="M429 709Q459 705 493 722Q535 738 597 706M588 698L610 720M493 754L536 757" stroke-width="12" fill="none"/>
+ <path d="M427 710L444 787M601 713L587 790" fill="none" stroke="#793322" stroke-width="6"/>
+ <!-- 眼镜 -->
+ <path fill="#191520" stroke="none" fill-rule="evenodd" d="M287 461L321 513Q425 501 498 533L544 533Q631 498 725 499L741 462L733 524L721 531C718 636 557 670 542 563Q520 545 508 566C490 669 319 645 316 543L304 526Z M345 541C354 513 466 528 487 551C500 583 459 632 388 613Q344 603 345 541Z M561 549C570 529 691 503 700 525Q708 590 652 606C592 625 553 584 561 549Z"/>
+ <path d="M343 518Q398 509 454 526M577 527Q639 505 689 507" fill="none" stroke="#857179" stroke-width="5"/>
+ <path d="M323 526L339 524M707 511L722 511" stroke-width="7" stroke="#ffc355"/>
+</g>
+</svg>

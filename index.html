@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#260f40">
+ <meta name="description" content="嘴硬街机厅 · 即点即玩的虚构讽刺漫画小游戏。与各地玩家分享一句吐槽，看到好笑的点个 +1。">
+ <link rel="preload" href="/pack/actor.webp" as="image" fetchpriority="high">
+ <link rel="preload" href="/pack/court.webp" as="image">
+ <link rel="preload" href="/art/tools.webp" as="image">
+ <link rel="license" href="/credits.txt">
+ <title>嘴硬街机厅</title><link rel="icon" href="/art/logo.webp">
+ <style>
+ #loadRetry{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9;border:3px solid #2d0d32;outline:2px solid #ffdb62;border-radius:16px;background:#ffdf67;color:#331038;line-height:1.2;font:bold 18px system-ui;padding:14px 22px;text-align:center;text-decoration:none;visibility:hidden;animation:showRetry 0s 10s forwards}
+ body:has(#game[data-ready="1"]) #loadRetry{display:none}
+ @keyframes showRetry{to{visibility:visible}}
+ </style>
+</head>
+<body>
+<a href="/" id="loadRetry" aria-label="重新加载">↻</a>
+<main id="arcade">
+ <div id="scene"><div id="game" tabindex="0" role="application" aria-label="游戏舞台。点击投掷，方向键瞄准，空格使用"></div></div>
+ <div id="left">
+  <img id="logo" src="/art/logo.webp" alt="嘴硬街机厅" draggable="false">
+  <div id="shortcuts">
+   <button id="restore" aria-label="恢复原貌" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8M9 15q3 3 6 0M10 11h.1m4 0h.1"/></svg><span>恢复原貌</span></button>
+   <button id="guideButton" aria-haspopup="dialog" aria-controls="guide" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.6 9a3.5 3.5 0 1 1 5.1 3.1Q12 13 12 14M12 17h.01"/></svg><span></span></button>
+  </div>
+  <section id="rack"><div id="tools"></div><div id="extra" hidden></div></section>
+ </div>
+ <div id="right">
+  <header id="hud">
+   <div id="combo"><span id="counter"><strong id="streak">0</strong></span> <span id="streakLabel">连击</span> <span id="factor">×1</span></div>
+   <div id="soundbar">
+    <button id="langButton" aria-haspopup="dialog" aria-label="语言"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 9h18M3 15h18"/></svg><span></span></button>
+    <button id="mute" aria-label="静音" aria-pressed="false" title="静音（M）"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9Z" fill="currentColor"/><path class="waves" d="M16 9q3 3 0 6M19 5q6 7 0 14"/><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg></button>
+    <button id="settings" aria-label="设置" title="设置"><svg viewBox="0 0 24 24"><path d="M9 4l1-2h4l1 2 2 1 2-.3 2 3.5-1.5 2.2v3.2l1.5 2.2-2 3.5-2-.3-2 1-1 2h-4l-1-2-2-1-2 .3-2-3.5 1.5-2.2v-3.2L3 8.2l2-3.5L7 5Z"/><circle cx="12" cy="12" r="3.4"/></svg></button>
+   </div>
+  </header>
+  <section id="social" aria-label="玩家弹幕">
+   <div id="stream"></div>
+   <button id="speak"><svg viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v10q0 2-2 2h-9l-6 4v-4H4q-2 0-2-2V6q0-2 2-2Z"/><path d="M7 9h10M7 13h6"/></svg>吐槽</button>
+   <button id="history">历史 · 0</button>
+  </section>
+  <button id="challenge" title="开始 30 秒嘴硬挑战"><svg viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="m12 14 4-4M9 2h6m-3 0v4m7 2 2-2"/></svg><span>嘴硬挑战</span><b>30 秒</b></button>
+  <div id="tasks" hidden></div>
+ </div>
+ <div id="tip" hidden></div>
+ <div id="caption" role="status"><span>点一下，看看他往哪儿瞟</span></div>
+ <small id="disclaimer">虚构讽刺</small>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+ <form method="dialog">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+  <h2 id="guideTitle"></h2><button class="close" autofocus>×</button>
+ </form>
+ <div role="tablist" aria-labelledby="guideTitle">
+  <button role="tab" id="forms" aria-controls="guidePage"></button>
+  <button role="tab" id="secrets" aria-controls="guidePage"></button>
+  <button role="tab" id="moves" aria-controls="guidePage"></button>
+ </div>
+ <div id="guidePage" role="tabpanel" tabindex="0"></div>
+</dialog>
+<dialog id="languages" aria-labelledby="languageTitle">
+ <form method="dialog"><h2 id="languageTitle">语言</h2><button type="button" id="autoLanguage"></button><button class="close">×</button></form>
+ <div id="langList" dir="ltr"></div>
+</dialog>
+<dialog id="prefs" aria-labelledby="prefsTitle">
+ <form method="dialog"><h2 id="prefsTitle">游戏设置</h2><button class="close" aria-label="关闭设置">×</button></form>
+ <label><span id="pinLabel">常用道具</span><select id="pin"></select></label><div id="checks"></div><div id="chatPrefs"></div>
+ <p>数字键选道具，方向键瞄准，空格使用。按 M 静音，Esc 返回。</p>
+ <button id="export">保存本局漫画</button><small id="rights"></small>
+ <details id="privacy"><summary></summary><small></small><a rel="noreferrer noopener" target="_blank" href="mailto:blteam2026@outlook.com"></a></details>
+</dialog>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

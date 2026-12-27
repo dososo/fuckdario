@@ -1,0 +1,35 @@
+{
+  "name": "fuckdario",
+  "private": true,
+  "license": "MIT",
+  "version": "2.6.2",
+  "type": "module",
+  "engines": {
+    "node": ">=22.17.0"
+  },
+  "scripts": {
+    "start": "npm run build && npm run local",
+    "test:edge": "node --import tsx --test edge/store.test.ts edge/restart.test.mjs edge/scheduled.test.mjs",
+    "build": "vite build",
+    "check": "tsc --noEmit && tsc -p tsconfig.edge.json",
+    "test": "tsx --test tests/*.test.ts",
+    "local": "wrangler dev --local --ip 127.0.0.1 --port 8792 --infer-origin-from-routes=false --persist-to .wrangler/local",
+    "smoke": "node --env-file=.dev.vars --import tsx tests/edge-e2e.ts",
+    "verify": "npm run check && npm test && npm run build && wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "danmaku": "2.0.10",
+    "phaser": "3.90.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@cloudflare/workers-types": "5.20261223.1",
+    "playwright": "1.65.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "tsx": "4.23.16",
+    "ws": "8.23.4",
+    "wrangler": "4.172.1"
+  }
+}

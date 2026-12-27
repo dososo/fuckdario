@@ -1,0 +1,127 @@
+/* 用原连击区作为入口，给挑战和声音按钮预留固定空间。 */
+#combo:has(#rankButton){flex:1;min-width:0;container-type:inline-size}
+#rankButton{display:flex;align-items:center;gap:inherit;width:100%;min-width:0;border-radius:14px;text-shadow:inherit;font-weight:inherit;touch-action:manipulation}
+.rk-cup{flex:none;width:clamp(24px,18cqi,42px);height:auto;filter:drop-shadow(0 2px 0 #53142e)}
+#rankButton[data-status=ready] .rk-cup{filter:drop-shadow(0 0 5px #ffcb53a6)}
+#rankButton:is([data-status=offline],[data-status=limited]) .rk-cup{filter:grayscale(.8)}
+#rankButton #counter{flex:1;min-width:0;container-type:inline-size;text-align:center}
+#combo:not(.hundreds) #rankButton #streak{font-size:min(clamp(36px,5vw,78px),73cqi);margin-right:0}
+@container (max-width:213px){#combo #rankButton #streakLabel{display:none}}
+@container (max-width:145px){#combo #rankButton #factor{display:none}}
+@media(max-aspect-ratio:6/5),(max-width:520px),(max-height:279px){
+ #combo:has(#rankButton){margin-right:calc(clamp(56px,18vw,92px) + 10px)}
+ #combo:not(.hundreds) #rankButton #streak{font-size:min(31px,70cqi)}
+}
+@media(max-width:355px){
+ #arcade:has(#rankButton) #logo{width:13vw}
+ #hud:has(#rankButton){padding-left:calc(14vw + 4px)}
+}
+@container (max-width:110px){#combo:not(.hundreds) #rankButton #streak{font-size:min(27px,70cqi)}}
+@container (max-width:84px){
+ #rankButton{flex-direction:column;justify-content:center;gap:7px}
+ #rankButton .rk-cup{width:18px}
+ #combo #rankButton #counter{width:100%;flex:none;line-height:1}
+ #combo:not(.hundreds) #rankButton #streak{font-size:19px}
+ #combo.hundreds #rankButton #streak{--size:19px}
+}
+
+#rankDialog{
+ --rk-gap:clamp(10px,3.5vw,22px);
+ color:var(--gold);background:#281039;border:2px solid #ffca67;border-radius:22px;
+ box-shadow:0 0 0 4px #160823,0 8px 0 4px #14051e,0 18px 68px #0c031dbf;
+ padding:0;width:min(570px,95vw);max-width:calc(100vw - 20px);height:min(744px,93dvh);max-height:calc(100dvh - 26px);
+ grid-template-rows:auto auto minmax(120px,1fr) auto;overscroll-behavior:contain;
+ font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+}
+#rankDialog[open]{display:grid}
+#rankDialog::backdrop{background:#120623c9;backdrop-filter:blur(4px)}
+#rankDialog form{display:flex;align-items:center;gap:8px;padding:13px var(--rk-gap);
+ background:radial-gradient(#ffe09f16 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(112deg,#a42648,#682055 62%,#451352);
+ border-bottom:1px solid #ffcb773d}
+#rankDialog form .rk-cup{width:47px;transform:rotate(-10deg)}
+#rankDialog form div{flex:1;min-width:0}
+#rankDialog h2{margin:1px 0;font-size:clamp(18px,4.7vw,25px);font-weight:950;line-height:1.13;color:#fff7ca;text-shadow:0 3px #430d32}
+#rankTop{font-weight:850;font-size:12px;letter-spacing:.035em}
+#rankDialog form button{display:grid;place-items:center;border:1px solid #fac68265;border-radius:50%;background:#2d0e4285;color:#ffe8bc}
+.rk-overview{padding:14px var(--rk-gap) 11px}
+.rk-self{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:4px;align-items:center;background:linear-gradient(120deg,#673064,#431e5a);border:1px solid #ffda7b6b;box-shadow:inset 0 1px #fff8ce16;border-radius:14px;padding:9px 5px;text-align:center}
+.rk-self>*{min-width:0}
+.rk-self small{font-size:12px;color:#f8d5e9}
+.rk-self strong{display:block;font-size:clamp(17px,4vw,23px);line-height:1.2;letter-spacing:-.02em}
+.rk-self .rk-none{font-size:14px}
+#rankSettings{display:flex;align-items:center;justify-content:center;gap:6px;padding-inline:6px;border-inline:1px solid #ffd67738}
+#rankSettings>svg{width:16px;height:16px;flex:none;color:var(--gold)}
+.rk-player{display:flex;align-items:center;gap:9px;min-width:0;font-weight:760;color:#fff6e4}
+.rk-player bdi{min-width:0;text-align:start}
+.rk-player [role=img]{display:grid;place-items:center;flex:none;color:#cab2d9;width:25px}
+.rk-player img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #ffffff30,0 1px 3px #170628}
+.rk-player svg{width:20px;height:20px}
+#rankStatus{margin:8px 0 0;font-size:13px;color:#b4f4d6;text-align:center}
+#rankStatus.rk-error{color:#ffb7a4}
+#rankStatus:empty{display:none}
+.rk-board{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#9c5786 #1c092e;background:#1d0c2e}
+.rk-board:focus-visible{outline-offset:-3px}
+.rk-board table{width:100%;text-align:start;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.rk-board :is(td,th){text-align:start;padding:8px 4px}
+.rk-board :is(td,th):first-child{text-align:center;width:17%}
+.rk-board :is(td,th):last-child{text-align:end;width:26%;padding-inline-end:var(--rk-gap)}
+.rk-board th{font-size:12px;position:sticky;top:0;z-index:1;background:#3d174d;color:#f5cbe9}
+.rk-board td{height:48px;font-weight:750;color:#dcaed7;border-bottom:1px solid #f7d5f01a}
+.rk-board td:last-child{font-size:1.2em;font-weight:950;color:#ffd971}
+.rk-board tr[aria-current]{background:#7241646e}
+.rk-board tr[aria-current] td:first-child{border-inline-start:3px solid var(--gold)}
+.rk-podium{display:inline-grid;place-items:center;border-radius:50%;border:2px solid #ffefb4;width:29px;height:29px;color:#601b18;background:linear-gradient(135deg,#fff09f,#ffb624);box-shadow:inset 0 0 0 2px #c964194d,0 2px 0 #8f3e10;font-weight:1000}
+.rk-place-2{background:linear-gradient(135deg,#eef8ff,#9db0dc);color:#34285d;border-color:#eaf7ff;box-shadow:0 2px 0 #6666a3}
+.rk-place-3{background:linear-gradient(135deg,#ffc499,#d67a46);color:#5e1d28;border-color:#ffd8b3;box-shadow:0 2px 0 #9e3a23}
+.rk-board:has(#rankRows:empty){display:flex;flex-direction:column}
+#rankEmpty{display:grid;place-content:center;justify-items:center;gap:12px;flex:1;text-align:center;padding:12px;color:#e5bbda;font-size:16px;font-weight:750}
+#rankEmpty .rk-cup{width:clamp(38px,8dvh,67px);opacity:.6}
+#rankDialog footer{display:flex;flex-direction:column;max-height:42dvh;padding:13px var(--rk-gap) 16px;border-top:1px solid #fbbedb26;background:#331441}
+#rankNotes{overflow:auto;scrollbar-width:thin;scrollbar-color:#b57096 #331441}
+#rankDialog footer:has(#rankActions[hidden]) :is(#rankNotes,#rankChanges){display:none}
+#rankDialog footer p{font-size:13px;line-height:1.45;margin:0 0 8px;color:#f2d7ee}
+#rankDialog #rankPrivacy{color:#ffd993}
+#rankChanges{justify-content:center;margin-block-end:9px}
+#rankChanges::before{content:"→";color:var(--gold)}
+#rankDialog:dir(rtl) #rankChanges::before{content:"←"}
+#rankActions,#rankDelete>div{display:flex;align-items:stretch;gap:9px}
+#rankDialog footer button{flex:1;min-width:0;font-size:15px;font-weight:850;line-height:1.25;padding:6px 10px;background:#53235f;border-radius:12px;color:#ffe2df;border:1px solid #b46992;box-shadow:0 3px 0 #170723}
+#rankDialog footer .rk-primary{flex:1.5;color:#3a1034;background:linear-gradient(#ffe779,#ffbd3d);border:2px solid #ffed99;box-shadow:inset 0 -3px 0 #ee862d,0 3px 0 #1b0829}
+#rankDialog #rankConfirm{background:#a82b39;color:#fff1d8;border-color:#fa916e}
+#rankDialog button:disabled{opacity:.6;cursor:wait}
+@media(hover:hover){
+ #rankButton:hover{background:#ffecbc17}
+ #rankDialog button:hover:not(:disabled),#rankButton:hover .rk-cup{filter:brightness(1.17)}
+}
+@media(max-width:420px),(max-height:635px){
+ #rankDialog{font-size:14px}
+ #rankDialog form{padding-block:7px;gap:5px}
+ #rankDialog form .rk-cup{width:32px}
+ .rk-overview{padding-block:9px}
+ .rk-self{padding:6px 2px;gap:1px}
+ .rk-self small{font-size:11px}
+ .rk-self .rk-none{font-size:12px}
+ #rankSettings,.rk-player{gap:5px}
+ #rankSettings{padding-inline:3px}
+ .rk-player [role=img]{width:21px}
+ .rk-board td:last-child{font-size:1.08em}
+ #rankDialog footer{padding-block:9px 12px}
+ #rankDialog footer p{font-size:12px;line-height:1.35}
+}
+@media(orientation:landscape) and (max-height:540px) and (min-width:550px){
+ #rankDialog{width:min(820px,96vw);grid-template-columns:minmax(234px,45%) 1fr;grid-template-rows:auto auto minmax(107px,1fr);--rk-gap:10px}
+ #rankDialog form{grid-column:1/-1;padding-block:3px}
+ #rankDialog h2{font-size:18px}
+ .rk-overview{grid-row:2;grid-column:1;padding-block:5px}
+ #rankSettings{font-size:13px}
+ #rankSettings>svg{width:12px}
+ .rk-board{grid-row:2/4;grid-column:2;min-height:130px}
+ #rankDialog footer{grid-row:3;grid-column:1;min-height:0;max-height:none;padding-block:6px 8px}
+ #rankDialog footer button{font-size:13px;padding:4px}
+ #rankActions,#rankDelete>div{gap:5px;margin-top:auto}
+ #rankDialog footer p{margin-bottom:4px}
+}
+@media(max-height:480px){
+ #rankDialog footer:has(#rankChanges:not([hidden])){max-height:none;min-height:min-content}
+ #rankDialog footer:has(#rankChanges:not([hidden])) #rankNotes{flex:none;max-height:54px}
+}

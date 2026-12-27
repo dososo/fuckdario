@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions":{"lib":["ES2023","ES2022.Intl"], "types":["@cloudflare/workers-types"]},
+  "include":["edge/index.ts", "server/validation.ts", "server/region.ts"]
+}
