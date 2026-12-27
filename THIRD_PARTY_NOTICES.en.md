@@ -4,15 +4,33 @@
 
 [Home](README.en.md) · [Project license](LICENSE) · [Runtime credits](public/credits.txt) · [Flag license](public/flags/LICENSE.txt)
 
-| Material | Source | Terms |
-| --- | --- | --- |
-| Source code and game logic | BLCaptain and contributors | MIT. Keep the copyright and license notices. |
-| Sample wooden puppet | Original artwork supplied as [SVG](artwork/actor.svg) and transparent WebP | MIT |
-| Public courtyard, logo and tools | Created with generative tools and adjusted for composition, transparency and sprite alignment. See `artwork/court.webp` and `public/art`. | MIT to the extent the project can grant rights. No exclusivity claimed. |
-| Effects and sound design | Original paths, motion and synthesized audio. Some effects were generated with Sound and trimmed, mixed or converted to PCM. | MIT to the extent the project can grant rights. |
-| arcade.flac | Samples from Kenney’s [Interface Sounds](https://kenney.nl/assets/interface-sounds), [Impact Sounds](https://kenney.nl/assets/impact-sounds) and [Sci-Fi Sounds](https://kenney.nl/assets/sci-fi-sounds), mixed with original effects | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) for the samples. MIT for the original work. |
-| Region icons | 249 SVGs in 4∶3 from [flag-icons](https://github.com/lipis/flag-icons) 7.10.0 by Panayiotis Lipiridis and contributors | MIT. Keep the included notice. |
-| Live character screenshots, animated previews and release videos | Gameplay, scripted captures and earlier demonstrations | For showcasing this game only. The code license grants no redistribution rights to the live character, imagery or footage. The original live character art and runtime layers are excluded. |
+## Source code and game logic
+
+BLCaptain and contributors. MIT. Keep the copyright and license notices.
+
+## Sample wooden puppet
+
+Original artwork supplied as [SVG](artwork/actor.svg) and transparent WebP. MIT.
+
+## Public courtyard, logo and tools
+
+Created with generative tools and adjusted for composition, transparency and sprite alignment. See `artwork/court.webp` and `public/art`. MIT to the extent the project can grant rights. No exclusivity claimed.
+
+## Effects and sound design
+
+Original paths, motion and synthesized audio. Some effects were generated with Sound and trimmed, mixed or converted to PCM. MIT to the extent the project can grant rights.
+
+## arcade.flac
+
+Samples from Kenney’s [Interface Sounds](https://kenney.nl/assets/interface-sounds), [Impact Sounds](https://kenney.nl/assets/impact-sounds) and [Sci-Fi Sounds](https://kenney.nl/assets/sci-fi-sounds), mixed with original effects. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) for the samples. MIT for the original work.
+
+## Region icons
+
+249 SVGs in 4∶3 from [flag-icons](https://github.com/lipis/flag-icons) 7.10.0 by Panayiotis Lipiridis and contributors. MIT. Keep the included notice.
+
+## Live character screenshots, animated previews and release videos
+
+Gameplay, scripted captures and earlier demonstrations. For showcasing this game only. The code license grants no redistribution rights to the live character, imagery or footage. The original live character art and runtime layers are excluded.
 
 [Runtime credits](public/credits.txt) include the licenses for Phaser, danmaku and their dependencies. The edge service uses Zod. Its license follows. Build tools and other dependencies retain their own licenses. See the [lockfile](package-lock.json) for versions. Fonts come from the browser and operating system.
 
